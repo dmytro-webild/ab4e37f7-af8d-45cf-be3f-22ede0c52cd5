@@ -9,11 +9,11 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #6d3fd6;
+  --primary-cta: #0066b2;
   --primary-cta-text: #ffffff;
   --secondary-cta: #e7e9e4;
   --secondary-cta-text: #10120f;
-  --background-accent: #6d3fd6;
+  --background-accent: #0066b2;
 
   --background: #f3f4f1;
   --foreground: #10120f;
@@ -37,7 +37,7 @@
   --input: #212221;
   --ring: var(--primary-cta);
 
-  --strand-tint: #c0267a;
+  --strand-tint: #ffffff;
 
   --font-heading: "Bricolage Grotesque", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-body: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
