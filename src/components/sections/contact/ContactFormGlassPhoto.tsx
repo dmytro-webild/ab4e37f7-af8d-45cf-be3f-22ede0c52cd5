@@ -78,8 +78,8 @@ const ContactFormGlassPhoto = ({
                 <label htmlFor={`${id}-message`} className="text-[length:var(--text-small)] text-foreground">{text.message}</label>
                 <textarea id={`${id}-message`} name="message" rows={4} required placeholder={hint.message} className="kit-card min-h-[8rem] w-full flex-1 resize-none rounded-[var(--radius-button)] px-4 py-3 text-[length:var(--text-body)] text-foreground outline-none placeholder:text-muted-foreground/70 focus-visible:ring-2 focus-visible:ring-ring/40" />
               </div>
-              <button type="submit" disabled={form.sent || form.sending} className="btn-primary inline-flex h-11 w-full items-center justify-center px-4 rounded-[var(--radius-button)] text-[length:var(--text-small)]">
-                {form.sending ? sendingText : form.failed ? errorText : primaryButton.text}
+              <button type="submit" disabled={form.sent || form.sending} className="btn-primary inline-flex h-11 w-full items-center justify-center px-4 rounded-[var(--radius-button)] text-[length:var(--text-small)] font-medium transition-all duration-200 disabled:opacity-75 disabled:cursor-not-allowed">
+                {form.sending ? sendingText : form.sent ? "Message sent!" : form.failed ? errorText : primaryButton.text}
               </button>
               <p aria-live="polite" className="text-center text-balance text-[length:var(--text-small)] text-muted-foreground">{form.sent ? successText : note}</p>
             </form>
