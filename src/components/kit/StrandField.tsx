@@ -382,8 +382,8 @@ export default function StrandField({ className = "" }: { className?: string }) 
       const lime = style.getPropertyValue("--primary").trim() || style.getPropertyValue("--accent").trim();
       const tint = style.getPropertyValue("--strand-tint").trim();
       const [r, g, b] = rgb(style.getPropertyValue("--background").trim(), "rgb(12 13 12)");
-      colors.a = rgb(lime, "rgb(200 242 92)");
-      colors.b = rgb(tint || lime, "rgb(63 196 224)");
+      colors.a = rgb(lime, "rgb(0 102 178)");
+      colors.b = rgb(tint || lime, "rgb(255 255 255)");
       colors.light = 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.5 ? 1 : 0;
     };
     readColors();
