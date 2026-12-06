@@ -93,6 +93,10 @@ export default function Layout() {
                   href: "mailto:hello@apexdigitl.com"
                 },
                 {
+                  label: "grantkieke04@gmail.com",
+                  href: "mailto:grantkieke04@gmail.com"
+                },
+                {
                   label: "100 Bauer Rd, Round Top, TX 78954",
                   href: "#contact"
                 },
