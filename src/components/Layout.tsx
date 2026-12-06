@@ -93,8 +93,8 @@ export default function Layout() {
                   href: "mailto:northmassey1234@gmail.com"
                 },
                 {
-                  label: "grantkieke01@gmail.com",
-                  href: "mailto:grantkieke01@gmail.com"
+                  label: "grantkieke04@gmail.com",
+                  href: "mailto:grantkieke04@gmail.com"
                 },
                 {
                   label: "100 Bauer Rd, Round Top, TX 78954",

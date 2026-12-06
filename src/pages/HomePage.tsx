@@ -332,7 +332,7 @@ export default function HomePage() {
             firstName: "Jordan",
             lastName: "Okafor",
             email: "northmassey1234@gmail.com",
-            secondaryEmail: "grantkieke01@gmail.com",
+            secondaryEmail: "grantkieke04@gmail.com",
             company: "Your business",
             message: "Which tier or custom features do you need?"
           }}
@@ -344,7 +344,7 @@ export default function HomePage() {
           imageSrc="https://img.b2bpic.net/free-photo/view-majestic-3d-eagle_23-2150813554.jpg"
           imageAlt="golden eagle statue on rocks"
           sendingText="Sending..."
-          errorText="Something went wrong. Please email northmassey1234@gmail.com or grantkieke01@gmail.com directly."
+          errorText="Something went wrong. Please email northmassey1234@gmail.com directly."
         />
       </div>
     </>

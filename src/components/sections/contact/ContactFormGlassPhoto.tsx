@@ -26,7 +26,7 @@ type ContactFormGlassPhotoProps = {
 };
 
 const DEFAULT_LABELS: Labels = { firstName: "First name", lastName: "Last name", email: "Work email", secondaryEmail: "Secondary email", company: "Company", message: "What should run first?" };
-const DEFAULT_PLACEHOLDERS: Labels = { firstName: "First name", lastName: "Last name", email: "you@email.com", secondaryEmail: "grantkieke01@gmail.com", company: "Your company", message: "Tell us how we can help." };
+const DEFAULT_PLACEHOLDERS: Labels = { firstName: "First name", lastName: "Last name", email: "you@email.com", secondaryEmail: "grantkieke04@gmail.com", company: "Your company", message: "Tell us how we can help." };
 
 const ContactFormGlassPhoto = ({
   title = "Tell us the task,",
@@ -56,7 +56,6 @@ const ContactFormGlassPhoto = ({
           <AppearOnScroll variant="fade" className="h-full">
             <form ref={formRef} onSubmit={form.onSubmit} className="kit-card flex h-full flex-col gap-5 p-6 lg:p-8">
               {form.honeypot}
-              <input type="hidden" name="_to" value="northmassey1234@gmail.com, grantkieke01@gmail.com" />
               <div className="grid grid-cols-1 gap-5 xl:grid-cols-2">
                 <div className="flex flex-col gap-2">
                   <label htmlFor={`${id}-first`} className="text-[length:var(--text-small)] text-foreground">{text.firstName}</label>
