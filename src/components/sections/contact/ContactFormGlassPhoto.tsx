@@ -8,7 +8,7 @@ import { useSiteForm } from "@/components/kit/submitForm";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
-type Labels = { firstName: string; lastName: string; email: string; secondaryEmail?: string; company: string; message: string };
+type Labels = { firstName: string; lastName: string; email: string; company: string; message: string };
 
 type ContactFormGlassPhotoProps = {
   title?: string;
@@ -25,8 +25,8 @@ type ContactFormGlassPhotoProps = {
   className?: string;
 };
 
-const DEFAULT_LABELS: Labels = { firstName: "First name", lastName: "Last name", email: "Work email", secondaryEmail: "Secondary email", company: "Company", message: "What should run first?" };
-const DEFAULT_PLACEHOLDERS: Labels = { firstName: "First name", lastName: "Last name", email: "you@email.com", secondaryEmail: "grantkieke04@gmail.com", company: "Your company", message: "Tell us how we can help." };
+const DEFAULT_LABELS: Labels = { firstName: "First name", lastName: "Last name", email: "Work email", company: "Company", message: "What should run first?" };
+const DEFAULT_PLACEHOLDERS: Labels = { firstName: "First name", lastName: "Last name", email: "you@email.com", company: "Your company", message: "Tell us how we can help." };
 
 const ContactFormGlassPhoto = ({
   title = "Tell us the task,",
@@ -66,15 +66,9 @@ const ContactFormGlassPhoto = ({
                   <input id={`${id}-last`} name="lastName" type="text" required autoComplete="family-name" placeholder={hint.lastName} className="kit-card h-11 w-full rounded-[var(--radius-button)] px-4 text-[length:var(--text-body)] text-foreground outline-none placeholder:text-muted-foreground/70 focus-visible:ring-2 focus-visible:ring-ring/40" />
                 </div>
               </div>
-              <div className="grid grid-cols-1 gap-5 xl:grid-cols-2">
-                <div className="flex flex-col gap-2">
-                  <label htmlFor={`${id}-email`} className="text-[length:var(--text-small)] text-foreground">{text.email}</label>
-                  <input id={`${id}-email`} name="email" type="email" required autoComplete="email" placeholder={hint.email} className="kit-card h-11 w-full rounded-[var(--radius-button)] px-4 text-[length:var(--text-body)] text-foreground outline-none placeholder:text-muted-foreground/70 focus-visible:ring-2 focus-visible:ring-ring/40" />
-                </div>
-                <div className="flex flex-col gap-2">
-                  <label htmlFor={`${id}-secondary-email`} className="text-[length:var(--text-small)] text-foreground">{text.secondaryEmail || "Secondary email"}</label>
-                  <input id={`${id}-secondary-email`} name="secondaryEmail" type="email" autoComplete="email" placeholder={hint.secondaryEmail} className="kit-card h-11 w-full rounded-[var(--radius-button)] px-4 text-[length:var(--text-body)] text-foreground outline-none placeholder:text-muted-foreground/70 focus-visible:ring-2 focus-visible:ring-ring/40" />
-                </div>
+              <div className="flex flex-col gap-2">
+                <label htmlFor={`${id}-email`} className="text-[length:var(--text-small)] text-foreground">{text.email}</label>
+                <input id={`${id}-email`} name="email" type="email" required autoComplete="email" placeholder={hint.email} className="kit-card h-11 w-full rounded-[var(--radius-button)] px-4 text-[length:var(--text-body)] text-foreground outline-none placeholder:text-muted-foreground/70 focus-visible:ring-2 focus-visible:ring-ring/40" />
               </div>
               <div className="flex flex-col gap-2">
                 <label htmlFor={`${id}-company`} className="text-[length:var(--text-small)] text-foreground">{text.company}</label>

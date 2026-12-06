@@ -324,7 +324,6 @@ export default function HomePage() {
             firstName: "First name",
             lastName: "Last name",
             email: "Work email",
-            secondaryEmail: "Secondary email",
             company: "Company name",
             message: "Tell us about your website"
           }}
@@ -332,7 +331,6 @@ export default function HomePage() {
             firstName: "Jordan",
             lastName: "Okafor",
             email: "hello@apexdigitl.com",
-            secondaryEmail: "grantkieke04@gmail.com",
             company: "Your business",
             message: "Which tier or custom features do you need?"
           }}
