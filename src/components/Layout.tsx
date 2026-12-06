@@ -89,8 +89,8 @@ export default function Layout() {
               title: "Contact",
               items: [
                 {
-                  label: "northmassey1234@gmail.com",
-                  href: "mailto:northmassey1234@gmail.com"
+                  label: "hello@apexdigitl.com",
+                  href: "mailto:hello@apexdigitl.com"
                 },
                 {
                   label: "grantkieke04@gmail.com",
